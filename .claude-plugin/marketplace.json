@@ -1,0 +1,17 @@
+{
+  "name": "readr",
+  "owner": {
+    "name": "thomashuangth"
+  },
+  "metadata": {
+    "description": "readr: skimmable AI replies, with one fixed meaning per markdown style and real colors in Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "readr",
+      "source": "./",
+      "description": "Skimmable AI replies: one fixed meaning per markdown style, real colors in Claude Code.",
+      "category": "productivity"
+    }
+  ]
+}

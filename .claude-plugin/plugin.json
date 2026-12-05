@@ -1,0 +1,8 @@
+{
+  "name": "readr",
+  "version": "0.1.0",
+  "description": "Skimmable AI replies: one fixed meaning per markdown style, real colors in Claude Code.",
+  "author": { "name": "thomashuangth" },
+  "license": "MIT",
+  "keywords": ["readability", "formatting", "markdown", "colors"]
+}

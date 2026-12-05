@@ -1,0 +1,5 @@
+spike/
+.claude/settings.local.json
+node_modules/
+.superpowers/
+__pycache__/

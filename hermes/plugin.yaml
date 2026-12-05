@@ -1,0 +1,6 @@
+name: readr
+version: "0.1.0"
+description: "Skimmable replies: each markdown style gets one fixed meaning (bold = key point, code = technical, strikethrough = avoid, italic = action, bold italic = danger). On Telegram, rewrites bold italic, which MarkdownV2 cannot show."
+author: thomashuangth
+provides_hooks:
+  - transform_llm_output
